@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NABU Intelligence | Complexity into clarity</title>
+  <meta name="description" content="NABU Intelligence builds software that makes complex projects manageable. We start with construction: Janus for project control and Saturn for planning.">
+  <meta name="theme-color" content="#01070F">
+  <link rel="canonical" href="https://nabu-intelligence.com/en/">
+  <link rel="alternate" hreflang="tr" href="https://nabu-intelligence.com/">
+  <link rel="alternate" hreflang="en" href="https://nabu-intelligence.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://nabu-intelligence.com/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NABU Intelligence">
+  <meta property="og:title" content="NABU Intelligence | Complexity into clarity">
+  <meta property="og:description" content="NABU Intelligence builds software that makes complex projects manageable. We start with construction: Janus for project control and Saturn for planning.">
+  <meta property="og:url" content="https://nabu-intelligence.com/en/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://nabu-intelligence.com/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"NABU Intelligence","url":"https://nabu-intelligence.com","email":"info@nabu-intelligence.com","logo":"https://nabu-intelligence.com/favicon.svg","sameAs":["https://www.linkedin.com/company/nabu-intelligence/"],"brand":[{"@type":"Brand","name":"Janus","url":"https://januscontrol.com/"},{"@type":"Brand","name":"Saturn"}]}</script>
+  <script type="module" crossorigin src="/assets/main-BPF0ptlF.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-CjszV1za.css">
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="#top" aria-label="NABU Intelligence home"><svg viewBox="110 90 990 796" aria-hidden="true"><path fill="currentColor" d="M130 806L650 479L650 372C650 290 602 238 522 235L522 400L215 573C146 612 118 660 118 722C118 754 123 782 130 806ZM555 178L685 95C748 110 775 152 786 205C802 290 815 372 825 458L706 392C690 330 682 280 654 230C634 198 606 186 555 178ZM638 548L1074 774C1040 826 990 844 938 840C892 836 850 814 810 792L638 704L342 880L185 822Z"/><path fill="#5FEA85" d="M823 440L1092 577L1092 723L838 586C828 540 824 490 823 440Z"/></svg><span><svg class="word" viewBox="510 62 670 156" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M510 211V65H550L609 158V65H645V211H606L547 117V211ZM672 211L732 65H778L838 211H795L783 180H725L713 211ZM737 148H771L754 101ZM868 65H955C990 65 1006 80 1006 101C1006 117 997 129 981 135C1001 140 1013 153 1013 171C1013 196 995 211 958 211H868ZM907 92V123H945C960 123 967 118 967 108C967 97 960 92 945 92ZM907 150V184H949C965 184 973 178 973 167C973 156 965 150 949 150ZM1040 65H1080V144C1080 168 1090 180 1111 180C1132 180 1142 168 1142 144V65H1180V146C1180 191 1155 215 1110 215C1065 215 1040 191 1040 146Z"/></svg><small>INTELLIGENCE</small></span></a>
+    <nav aria-label="Main menu">
+      <a class="link" href="#janus">Janus</a>
+      <a class="link" href="#saturn">Saturn</a>
+      <a class="link" href="/en/about/">About</a>
+      <span class="lang" role="group" aria-label="Language"><a href="/" hreflang="tr" lang="tr">TR</a><span aria-current="true">EN</span></span>
+      <a class="button small" href="/en/contact/">Contact</a>
+      <details class="menu"><summary class="button small">Menu</summary>
+        <div><a href="#janus">Janus</a><a href="#saturn">Saturn</a><a href="/en/about/">About</a><a href="/en/contact/">Contact</a></div>
+      </details>
+    </nav>
+  </header>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="labels" id="labels">
+    <a href="#janus"><svg class="mark" viewBox="0 10 120 100" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="ljg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35C7E8"/><stop offset="1" stop-color="#3478F6"/></linearGradient><radialGradient id="ljc"><stop offset=".2" stop-color="#35C7E8" stop-opacity=".85"/><stop offset="1" stop-color="#35C7E8" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="48" stroke="#e6edf7" stroke-width=".8" opacity=".18"/><path d="M50 16A44 44 0 0 0 50 104" stroke="#e6edf7" stroke-width="9"/><path d="M70 16A44 44 0 0 1 70 104" stroke="url(#ljg)" stroke-width="9"/><path d="M52 36A26 26 0 0 0 52 84" stroke="#e6edf7" stroke-width="2.5" opacity=".4"/><path d="M68 36A26 26 0 0 1 68 84" stroke="#35C7E8" stroke-width="2.5" stroke-dasharray="3 5" opacity=".7"/><circle cx="60" cy="60" r="17" fill="url(#ljc)"/><circle cx="60" cy="60" r="5.5" fill="#ecfeff"/></svg>Janus</a><a href="#saturn"><svg class="mark" viewBox="-2 21 128 78" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="lsg" gradientUnits="userSpaceOnUse" x1="2" y1="60" x2="118" y2="60"><stop offset="0" stop-color="#35C7E8"/><stop offset="1" stop-color="#3478F6"/></linearGradient><mask id="lsp" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><path transform="rotate(-20 60 60)" d="M1 60A59 15 0 0 0 119 60" stroke="#000" stroke-width="13.5"/></mask><mask id="lsr" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><path d="M0 -11L11 0L0 11L-11 0z" transform="translate(119 60) rotate(20)" fill="#000"/></mask><mask id="lsb" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><circle cx="60" cy="60" r="38" fill="#000"/><path d="M0 -11L11 0L0 11L-11 0z" transform="translate(119 60) rotate(20)" fill="#000"/></mask></defs><g mask="url(#lsp)" stroke="#e6edf7" stroke-width="9"><path d="M43.2 34H76.8"/><path d="M33.2 47H52"/><path d="M66 47H86.8" stroke="url(#lsg)"/><path d="M30.5 60H89.5"/><path d="M33.2 73H86.8"/><path d="M43.2 86H76.8"/></g><g transform="rotate(-20 60 60)"><g stroke="url(#lsg)" stroke-width="6.5"><g mask="url(#lsb)"><path d="M1 60A59 15 0 0 1 119 60"/></g><g mask="url(#lsr)"><path d="M1 60A59 15 0 0 0 119 60"/></g></g><path d="M0 -6.4L6.4 0L0 6.4L-6.4 0z" transform="translate(119 60) rotate(20)" fill="#FFB23E" stroke="#FFB23E" stroke-width="2.4" stroke-linejoin="round"/></g></svg>Saturn</a><a href="#next">Next</a>
+  </div>
+  <main id="main">
+    <section class="hero" id="top" data-at="0">
+      <div class="copy">
+        <h1>Complexity into clarity<i>.</i></h1>
+        <p>NABU Intelligence builds software that makes complex projects manageable. We are starting with construction.</p>
+        <div class="actions"><a class="button" href="#solutions">Explore solutions</a><a class="text-link" href="mailto:info@nabu-intelligence.com?subject=Demo%20request">Request a demo</a></div>
+      </div>
+    </section>
+    <section class="stop" id="solutions" data-at="1">
+      <div class="copy"><h2>Every solution is its own world<i>.</i></h2><p>Each product focuses on a single problem. All of them grow around the same centre: NABU.</p></div>
+    </section>
+    <section class="world green" id="janus" data-from="2" data-to="3" data-cuts=".26,.52,.77">
+      <div class="stage"><div class="copy">
+        <div class="steps">
+          <article class="step">
+            <h2 class="named"><svg class="mark" viewBox="0 10 120 100" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="Janus0g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35C7E8"/><stop offset="1" stop-color="#3478F6"/></linearGradient><radialGradient id="Janus0c"><stop offset=".2" stop-color="#35C7E8" stop-opacity=".85"/><stop offset="1" stop-color="#35C7E8" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="48" stroke="#e6edf7" stroke-width=".8" opacity=".18"/><path d="M50 16A44 44 0 0 0 50 104" stroke="#e6edf7" stroke-width="9"/><path d="M70 16A44 44 0 0 1 70 104" stroke="url(#Janus0g)" stroke-width="9"/><path d="M52 36A26 26 0 0 0 52 84" stroke="#e6edf7" stroke-width="2.5" opacity=".4"/><path d="M68 36A26 26 0 0 1 68 84" stroke="#35C7E8" stroke-width="2.5" stroke-dasharray="3 5" opacity=".7"/><circle cx="60" cy="60" r="17" fill="url(#Janus0c)"/><circle cx="60" cy="60" r="5.5" fill="#ecfeff"/></svg><span>Janus<i>.</i></span></h2>
+            <p class="lead">One eye on the past, one on the future.</p>
+            <p>It does not replace your ERP or planning software. It links their data in one control model.</p>
+          </article>
+          <article class="step">
+            <p class="tag"><svg class="mark" viewBox="0 10 120 100" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="Janus1g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35C7E8"/><stop offset="1" stop-color="#3478F6"/></linearGradient><radialGradient id="Janus1c"><stop offset=".2" stop-color="#35C7E8" stop-opacity=".85"/><stop offset="1" stop-color="#35C7E8" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="48" stroke="#e6edf7" stroke-width=".8" opacity=".18"/><path d="M50 16A44 44 0 0 0 50 104" stroke="#e6edf7" stroke-width="9"/><path d="M70 16A44 44 0 0 1 70 104" stroke="url(#Janus1g)" stroke-width="9"/><path d="M52 36A26 26 0 0 0 52 84" stroke="#e6edf7" stroke-width="2.5" opacity=".4"/><path d="M68 36A26 26 0 0 1 68 84" stroke="#35C7E8" stroke-width="2.5" stroke-dasharray="3 5" opacity=".7"/><circle cx="60" cy="60" r="17" fill="url(#Janus1c)"/><circle cx="60" cy="60" r="5.5" fill="#ecfeff"/></svg>Janus</p>
+            <h3>Every BOQ item meets its activity<i>.</i></h3>
+            <p>Revenue, cost and time come together on the same item. Unmapped and double-counted amounts are reported separately.</p>
+          </article>
+          <article class="step">
+            <p class="tag"><svg class="mark" viewBox="0 10 120 100" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="Janus2g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35C7E8"/><stop offset="1" stop-color="#3478F6"/></linearGradient><radialGradient id="Janus2c"><stop offset=".2" stop-color="#35C7E8" stop-opacity=".85"/><stop offset="1" stop-color="#35C7E8" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="48" stroke="#e6edf7" stroke-width=".8" opacity=".18"/><path d="M50 16A44 44 0 0 0 50 104" stroke="#e6edf7" stroke-width="9"/><path d="M70 16A44 44 0 0 1 70 104" stroke="url(#Janus2g)" stroke-width="9"/><path d="M52 36A26 26 0 0 0 52 84" stroke="#e6edf7" stroke-width="2.5" opacity=".4"/><path d="M68 36A26 26 0 0 1 68 84" stroke="#35C7E8" stroke-width="2.5" stroke-dasharray="3 5" opacity=".7"/><circle cx="60" cy="60" r="17" fill="url(#Janus2c)"/><circle cx="60" cy="60" r="5.5" fill="#ecfeff"/></svg>Janus</p>
+            <h3>See variance before month-end<i>.</i></h3>
+            <p>Earned value, CPI, SPI and the estimate at completion are all calculated from the same data.</p>
+          </article>
+          <article class="step">
+            <p class="tag"><svg class="mark" viewBox="0 10 120 100" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="Janus3g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35C7E8"/><stop offset="1" stop-color="#3478F6"/></linearGradient><radialGradient id="Janus3c"><stop offset=".2" stop-color="#35C7E8" stop-opacity=".85"/><stop offset="1" stop-color="#35C7E8" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="48" stroke="#e6edf7" stroke-width=".8" opacity=".18"/><path d="M50 16A44 44 0 0 0 50 104" stroke="#e6edf7" stroke-width="9"/><path d="M70 16A44 44 0 0 1 70 104" stroke="url(#Janus3g)" stroke-width="9"/><path d="M52 36A26 26 0 0 0 52 84" stroke="#e6edf7" stroke-width="2.5" opacity=".4"/><path d="M68 36A26 26 0 0 1 68 84" stroke="#35C7E8" stroke-width="2.5" stroke-dasharray="3 5" opacity=".7"/><circle cx="60" cy="60" r="17" fill="url(#Janus3c)"/><circle cx="60" cy="60" r="5.5" fill="#ecfeff"/></svg>Janus</p>
+            <h3>The system calculates, AI interprets<i>.</i></h3>
+            <p>Every figure in the period report comes from the system. AI prepares the draft, you approve it.</p>
+            <div class="actions"><a class="button" href="https://januscontrol.com/" target="_blank" rel="noopener">Explore Janus<span class="arrow" aria-hidden="true"> ↗</span><span class="sr"> (opens in a new tab)</span></a></div>
+          </article>
+        </div>
+        <div class="readout" aria-hidden="true">
+          <dl><div><dt>Physical progress</dt><dd id="j-pct">0%</dd></div><div><dt>CPI</dt><dd id="j-cpi">0.94</dd></div><div><dt>SPI</dt><dd id="j-spi">0.90</dd></div></dl>
+          <p><span class="key mint">Earned value</span><span class="key gold">Actual cost</span><span class="note">Sample project data</span></p>
+        </div>
+      </div></div>
+    </section>
+    <section class="world right blue" id="saturn" data-from="4" data-to="5" data-cuts=".26,.50,.78">
+      <div class="stage"><div class="copy">
+        <div class="steps">
+          <article class="step">
+            <h2 class="named"><svg class="mark" viewBox="-2 21 128 78" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="Saturn0g" gradientUnits="userSpaceOnUse" x1="2" y1="60" x2="118" y2="60"><stop offset="0" stop-color="#35C7E8"/><stop offset="1" stop-color="#3478F6"/></linearGradient><mask id="Saturn0p" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><path transform="rotate(-20 60 60)" d="M1 60A59 15 0 0 0 119 60" stroke="#000" stroke-width="13.5"/></mask><mask id="Saturn0r" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><path d="M0 -11L11 0L0 11L-11 0z" transform="translate(119 60) rotate(20)" fill="#000"/></mask><mask id="Saturn0b" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><circle cx="60" cy="60" r="38" fill="#000"/><path d="M0 -11L11 0L0 11L-11 0z" transform="translate(119 60) rotate(20)" fill="#000"/></mask></defs><g mask="url(#Saturn0p)" stroke="#e6edf7" stroke-width="9"><path d="M43.2 34H76.8"/><path d="M33.2 47H52"/><path d="M66 47H86.8" stroke="url(#Saturn0g)"/><path d="M30.5 60H89.5"/><path d="M33.2 73H86.8"/><path d="M43.2 86H76.8"/></g><g transform="rotate(-20 60 60)"><g stroke="url(#Saturn0g)" stroke-width="6.5"><g mask="url(#Saturn0b)"><path d="M1 60A59 15 0 0 1 119 60"/></g><g mask="url(#Saturn0r)"><path d="M1 60A59 15 0 0 0 119 60"/></g></g><path d="M0 -6.4L6.4 0L0 6.4L-6.4 0z" transform="translate(119 60) rotate(20)" fill="#FFB23E" stroke="#FFB23E" stroke-width="2.4" stroke-linejoin="round"/></g></svg><span>Saturn<i>.</i></span></h2>
+            <p class="lead">Where time turns into structure.</p>
+            <p>Our new planning software for construction projects. Every bar in its rings stands for an activity in the schedule.</p>
+          </article>
+          <article class="step">
+            <p class="tag"><svg class="mark" viewBox="-2 21 128 78" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="Saturn1g" gradientUnits="userSpaceOnUse" x1="2" y1="60" x2="118" y2="60"><stop offset="0" stop-color="#35C7E8"/><stop offset="1" stop-color="#3478F6"/></linearGradient><mask id="Saturn1p" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><path transform="rotate(-20 60 60)" d="M1 60A59 15 0 0 0 119 60" stroke="#000" stroke-width="13.5"/></mask><mask id="Saturn1r" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><path d="M0 -11L11 0L0 11L-11 0z" transform="translate(119 60) rotate(20)" fill="#000"/></mask><mask id="Saturn1b" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><circle cx="60" cy="60" r="38" fill="#000"/><path d="M0 -11L11 0L0 11L-11 0z" transform="translate(119 60) rotate(20)" fill="#000"/></mask></defs><g mask="url(#Saturn1p)" stroke="#e6edf7" stroke-width="9"><path d="M43.2 34H76.8"/><path d="M33.2 47H52"/><path d="M66 47H86.8" stroke="url(#Saturn1g)"/><path d="M30.5 60H89.5"/><path d="M33.2 73H86.8"/><path d="M43.2 86H76.8"/></g><g transform="rotate(-20 60 60)"><g stroke="url(#Saturn1g)" stroke-width="6.5"><g mask="url(#Saturn1b)"><path d="M1 60A59 15 0 0 1 119 60"/></g><g mask="url(#Saturn1r)"><path d="M1 60A59 15 0 0 0 119 60"/></g></g><path d="M0 -6.4L6.4 0L0 6.4L-6.4 0z" transform="translate(119 60) rotate(20)" fill="#FFB23E" stroke="#FFB23E" stroke-width="2.4" stroke-linejoin="round"/></g></svg>Saturn</p>
+            <h3>The schedule moves, the building rises<i>.</i></h3>
+            <p>Every bar on the board stands for work on site. As you scroll, both are completed together.</p>
+          </article>
+          <article class="step">
+            <p class="tag"><svg class="mark" viewBox="-2 21 128 78" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="Saturn2g" gradientUnits="userSpaceOnUse" x1="2" y1="60" x2="118" y2="60"><stop offset="0" stop-color="#35C7E8"/><stop offset="1" stop-color="#3478F6"/></linearGradient><mask id="Saturn2p" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><path transform="rotate(-20 60 60)" d="M1 60A59 15 0 0 0 119 60" stroke="#000" stroke-width="13.5"/></mask><mask id="Saturn2r" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><path d="M0 -11L11 0L0 11L-11 0z" transform="translate(119 60) rotate(20)" fill="#000"/></mask><mask id="Saturn2b" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><circle cx="60" cy="60" r="38" fill="#000"/><path d="M0 -11L11 0L0 11L-11 0z" transform="translate(119 60) rotate(20)" fill="#000"/></mask></defs><g mask="url(#Saturn2p)" stroke="#e6edf7" stroke-width="9"><path d="M43.2 34H76.8"/><path d="M33.2 47H52"/><path d="M66 47H86.8" stroke="url(#Saturn2g)"/><path d="M30.5 60H89.5"/><path d="M33.2 73H86.8"/><path d="M43.2 86H76.8"/></g><g transform="rotate(-20 60 60)"><g stroke="url(#Saturn2g)" stroke-width="6.5"><g mask="url(#Saturn2b)"><path d="M1 60A59 15 0 0 1 119 60"/></g><g mask="url(#Saturn2r)"><path d="M1 60A59 15 0 0 0 119 60"/></g></g><path d="M0 -6.4L6.4 0L0 6.4L-6.4 0z" transform="translate(119 60) rotate(20)" fill="#FFB23E" stroke="#FFB23E" stroke-width="2.4" stroke-linejoin="round"/></g></svg>Saturn</p>
+            <h3>The critical path stays in sight<i>.</i></h3>
+            <p>Activities that drive the finish date stand out in gold, so you know from the start where a delay would hurt.</p>
+          </article>
+          <article class="step">
+            <p class="tag"><svg class="mark" viewBox="-2 21 128 78" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="Saturn3g" gradientUnits="userSpaceOnUse" x1="2" y1="60" x2="118" y2="60"><stop offset="0" stop-color="#35C7E8"/><stop offset="1" stop-color="#3478F6"/></linearGradient><mask id="Saturn3p" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><path transform="rotate(-20 60 60)" d="M1 60A59 15 0 0 0 119 60" stroke="#000" stroke-width="13.5"/></mask><mask id="Saturn3r" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><path d="M0 -11L11 0L0 11L-11 0z" transform="translate(119 60) rotate(20)" fill="#000"/></mask><mask id="Saturn3b" x="-20" y="-10" width="160" height="140" maskUnits="userSpaceOnUse"><path d="M-20-10H140V130H-20z" fill="#fff"/><circle cx="60" cy="60" r="38" fill="#000"/><path d="M0 -11L11 0L0 11L-11 0z" transform="translate(119 60) rotate(20)" fill="#000"/></mask></defs><g mask="url(#Saturn3p)" stroke="#e6edf7" stroke-width="9"><path d="M43.2 34H76.8"/><path d="M33.2 47H52"/><path d="M66 47H86.8" stroke="url(#Saturn3g)"/><path d="M30.5 60H89.5"/><path d="M33.2 73H86.8"/><path d="M43.2 86H76.8"/></g><g transform="rotate(-20 60 60)"><g stroke="url(#Saturn3g)" stroke-width="6.5"><g mask="url(#Saturn3b)"><path d="M1 60A59 15 0 0 1 119 60"/></g><g mask="url(#Saturn3r)"><path d="M1 60A59 15 0 0 0 119 60"/></g></g><path d="M0 -6.4L6.4 0L0 6.4L-6.4 0z" transform="translate(119 60) rotate(20)" fill="#FFB23E" stroke="#FFB23E" stroke-width="2.4" stroke-linejoin="round"/></g></svg>Saturn</p>
+            <h3>From first dig to first departure<i>.</i></h3>
+            <p>Foundations, frame, roof, track and testing advance in one connected schedule.</p>
+            <div class="actions"><a class="button" href="mailto:info@nabu-intelligence.com?subject=About%20Saturn">Tell me when it launches</a></div>
+          </article>
+        </div>
+        <div class="readout" aria-hidden="true" data-finish="Handed over">
+          <dl><div><dt>Week</dt><dd id="p-week">0/32</dd></div><div><dt>Activities done</dt><dd id="p-done">0/6</dd></div><div class="wide"><dt>Critical now</dt><dd id="p-now">–</dd></div></dl>
+          <p><span class="key gold">Critical path</span><span class="key sky">Other work</span><span class="note">Sample schedule</span></p>
+        </div>
+      </div></div>
+    </section>
+    <section class="world short ice" id="next" data-from="6" data-to="7" data-cuts=".5">
+      <div class="stage"><div class="copy">
+        <div class="steps">
+          <article class="step">
+            <h2><span>New worlds are forming<i>.</i></span></h2>
+            <p>Every new solution starts by gathering around a scattered problem.</p>
+          </article>
+          <article class="step">
+            <h3>We started with construction. We won’t stop there<i>.</i></h3>
+            <p>We will take the same approach to new products and other industries.</p>
+            <div class="actions"><a class="button" href="mailto:info@nabu-intelligence.com?subject=Solution%20partnership">Tell us what you need</a></div>
+          </article>
+        </div>
+      </div></div>
+    </section>
+    <section class="last" id="contact" data-at="8">
+      <div class="copy">
+        <h2>Let’s talk about your project<i>.</i></h2><p>Tell us how you work, and we will find the right solution together.</p>
+        <div class="actions"><a class="button" href="mailto:info@nabu-intelligence.com?subject=Demo%20request">Request a demo</a><a class="text-link" href="mailto:info@nabu-intelligence.com">info@nabu-intelligence.com</a></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="foot">
+      <div class="foot-brand"><svg viewBox="110 90 990 796" aria-hidden="true"><path fill="currentColor" d="M130 806L650 479L650 372C650 290 602 238 522 235L522 400L215 573C146 612 118 660 118 722C118 754 123 782 130 806ZM555 178L685 95C748 110 775 152 786 205C802 290 815 372 825 458L706 392C690 330 682 280 654 230C634 198 606 186 555 178ZM638 548L1074 774C1040 826 990 844 938 840C892 836 850 814 810 792L638 704L342 880L185 822Z"/><path fill="#5FEA85" d="M823 440L1092 577L1092 723L838 586C828 540 824 490 823 440Z"/></svg><p>Software for complex projects.</p></div>
+      <div><h2>Solutions</h2>
+        <a href="/en/#janus">Janus</a><a href="/en/#saturn">Saturn</a><a href="/en/#next">New worlds</a></div>
+      <div><h2>Company</h2>
+        <a href="/en/about/">About</a><a href="/en/contact/">Contact</a><a href="/en/privacy/">Privacy</a></div>
+      <div><h2>Get in touch</h2>
+        <a href="mailto:info@nabu-intelligence.com">info@nabu-intelligence.com</a><a class="" href="https://www.linkedin.com/company/nabu-intelligence/" target="_blank" rel="noopener">LinkedIn<span class="arrow" aria-hidden="true"> ↗</span><span class="sr"> (opens in a new tab)</span></a><a class="" href="https://januscontrol.com/" target="_blank" rel="noopener">januscontrol.com<span class="arrow" aria-hidden="true"> ↗</span><span class="sr"> (opens in a new tab)</span></a></div>
+    </div>
+    <p class="legal">© 2026 NABU Intelligence</p>
+  </footer>
+</body>
+</html>
