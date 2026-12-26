@@ -8,4 +8,6 @@
   <url><loc>https://nabu-intelligence.com/en/contact/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://nabu-intelligence.com/iletisim/"/><xhtml:link rel="alternate" hreflang="en" href="https://nabu-intelligence.com/en/contact/"/></url>
   <url><loc>https://nabu-intelligence.com/gizlilik/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://nabu-intelligence.com/gizlilik/"/><xhtml:link rel="alternate" hreflang="en" href="https://nabu-intelligence.com/en/privacy/"/></url>
   <url><loc>https://nabu-intelligence.com/en/privacy/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://nabu-intelligence.com/gizlilik/"/><xhtml:link rel="alternate" hreflang="en" href="https://nabu-intelligence.com/en/privacy/"/></url>
+  <url><loc>https://nabu-intelligence.com/sehir/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://nabu-intelligence.com/sehir/"/><xhtml:link rel="alternate" hreflang="en" href="https://nabu-intelligence.com/en/city/"/></url>
+  <url><loc>https://nabu-intelligence.com/en/city/</loc><xhtml:link rel="alternate" hreflang="tr" href="https://nabu-intelligence.com/sehir/"/><xhtml:link rel="alternate" hreflang="en" href="https://nabu-intelligence.com/en/city/"/></url>
 </urlset>
